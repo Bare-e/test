@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boka rum pa Bratell Hotel - fyll i dina uppgifter och valj rumstyp och betalningssatt.">
+  <title>Bratell Hotel - Boka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hoppa till innehall</a>
+
+  <header class="site-header">
+    <div class="header-logo">
+      <img src="logo.webp" alt="Bratell Hotel logotyp - Sov bara har" width="220" height="144">
+    </div>
+    <div class="header-hero">
+      <img src="hero.webp" alt="Bratell Hotels poolomrade med orangea solstolar och palmer" width="1200" height="400">
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Huvudmeny">
+    <span class="nav-title" aria-hidden="true">Booking</span>
+    <button class="hamburger-btn" id="hamburger-btn" aria-controls="nav-list" aria-expanded="false" aria-label="Oppna och stang meny">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-list" role="list">
+      <li><a href="index.html">Valkommen</a></li>
+      <li><a href="boka.html" class="active" aria-current="page">Boka</a></li>
+      <li><a href="hitta.html">Hitta</a></li>
+      <li><a href="matsedel.html">Matsedel</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <div class="content-grid">
+      <div class="card">
+        <h1>Boka rum</h1>
+        <div class="form-group">
+          <label for="firstname">First name</label>
+          <input type="text" id="firstname" name="firstname" autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label for="surname">Surname</label>
+          <input type="text" id="surname" name="surname" autocomplete="family-name">
+        </div>
+        <div class="form-group">
+          <label for="roomtype">Room typ</label>
+          <select id="roomtype" name="roomtype">
+            <option value=""></option>
+            <option value="enkelrum">Enkelrum</option>
+            <option value="dubbelrum">Dubbelrum</option>
+            <option value="svit">Svit</option>
+            <option value="familjerum">Familjerum</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="paymethod">Pay method</label>
+          <select id="paymethod" name="paymethod">
+            <option value=""></option>
+            <option value="kort">Betalkort</option>
+            <option value="faktura">Faktura</option>
+            <option value="swish">Swish</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card textarea-card">
+        <label class="textarea-label" for="other">Other</label>
+        <textarea id="other" name="other"></textarea>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bratell Hotel | Storgatan 1 | 123 45 Storstad | 012 - 12 34 56</p>
+  </footer>
+  <script src="menu.js"></script>
+</body>
+</html>

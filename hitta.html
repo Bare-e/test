@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hitta till Bratell Hotel - vi ligger pa Storgatan 1 i Storstad. Se var karta for vagbeskrivning.">
+  <title>Bratell Hotel - Hitta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Hoppa till innehall</a>
+
+  <header class="site-header">
+    <div class="header-logo">
+      <img src="logo.webp" alt="Bratell Hotel logotyp - Sov bara har" width="220" height="144">
+    </div>
+    <div class="header-hero">
+      <img src="hero.webp" alt="Bratell Hotels poolomrade med orangea solstolar och palmer" width="1200" height="400">
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Huvudmeny">
+    <span class="nav-title" aria-hidden="true">Hitta</span>
+    <button class="hamburger-btn" id="hamburger-btn" aria-controls="nav-list" aria-expanded="false" aria-label="Oppna och stang meny">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-list" role="list">
+      <li><a href="index.html">Valkommen</a></li>
+      <li><a href="boka.html">Boka</a></li>
+      <li><a href="hitta.html" class="active" aria-current="page">Hitta</a></li>
+      <li><a href="matsedel.html">Matsedel</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <div class="content-grid">
+      <div class="card">
+        <h1>Hitta</h1>
+        <div class="map-wrapper">
+          <iframe
+            title="Karta over Bratell Hotels placering i Storstad"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2253.590204613177!2d13.00068031588752!3d55.60586998054374!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4653a15a8e0f3a2b%3A0x4019078290e7c40!2sMalmo%20Castle!5e0!3m2!1ssv!2sse!4v1683000000000!5m2!1ssv!2sse"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Hur du tar dig hit</h2>
+        <p>
+          Bratell Hotel ligger centralt i Storstad med utmarkta kommunikationer.
+          Vi finns pa Storgatan 1 och ar latt att na bade med bil och kollektivtrafik.
+          Parkering finns tillganglig i anslutning till hotellet.
+        </p>
+        <br>
+        <h2>Adress</h2>
+        <address>
+          Storgatan 1<br>
+          123 45 Storstad<br>
+          Telefon: <a href="tel:012123456" style="color:inherit;">012 - 12 34 56</a>
+        </address>
+        <br>
+        <p><strong>Incheckning:</strong> 14:00 &nbsp;|&nbsp; <strong>Utcheckning:</strong> 12:00</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bratell Hotel | Storgatan 1 | 123 45 Storstad | 012 - 12 34 56</p>
+  </footer>
+  <script src="menu.js"></script>
+</body>
+</html>
